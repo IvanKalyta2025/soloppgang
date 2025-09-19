@@ -1,0 +1,6 @@
+[
+    {"id": 1,"name": "cardnumber1","attack": 3,"defense": 4,"image": "1.png"},
+    {"id": 2,"name": "cardnumber2","attack": 5,"defense": 7,"image": "2.png"},
+    {"id": 3,"name": "cardnumber3","attack": 8,"defense": 12,"image": "3.png"},
+    {"id": 4,"name": "cardnumber4","attack": 12,"defense": 18,"image": "4.png"}
+]

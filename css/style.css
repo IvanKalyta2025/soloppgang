@@ -1,0 +1,100 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  color: #fff;
+  background-image: url("/images/background-image.jpg ");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.game-board {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.opponent-cards {
+  flex: 1;
+  border-bottom: 2px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+}
+
+.bonus-card-opponent {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+
+.table-cards-opponent {
+  border: 3px solid red;
+  margin-left: 5px;
+  width: 80%;
+  height: 100%;
+}
+
+.table-cards {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  flex: 1;
+  border-bottom: 2px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+}
+
+.block-1 {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+
+.block-2 {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+
+.block-3 {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+.block-4 {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+.block-5 {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+.player-cards {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+}
+
+.bonus-card-player {
+  border: 3px solid red;
+  width: 20%;
+  height: 100%;
+}
+
+.table-cards-player {
+  border: 3px solid red;
+  margin-left: 5px;
+  width: 80%;
+  height: 100%;
+}
